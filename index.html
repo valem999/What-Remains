@@ -359,7 +359,7 @@ body {
 }
 </style><script role="script" id="twine-user-script" type="text/twine-javascript">
 // Crear el objeto de audio global
-window.bgMusic = new Audio("assets/audio/Ambientsound.mp3");
+window.bgMusic = new Audio("Ambientsound.mp3");
 window.bgMusic.loop = true;
 window.bgMusic.volume = 0.1; // ajusta si querés
 
@@ -384,7 +384,7 @@ $(document).on(":storyready", function() {
 
 $(document).on(':passagerender', function (ev) {
     const name = ev.passage.title;                 // nombre del pasaje
-    const filename = 'assets/illustrations/' + name + '.jpg';  // ruta completa
+    const filename = name + '.jpg';  // ruta completa
 
     $('body').css('background-image', `url("${filename}")`);
 });
@@ -459,7 +459,7 @@ if (!window._bgmInitialized) {
 </tw-passagedata><tw-passagedata pid="2" name="Dr. Shimizu" tags="" position="600,600" size="100,100">:: Dr. Shimizu
 &lt;div class=&quot;vintage-box&quot;&gt;&lt;!-- TÍTULO Y SUBTÍTULO CENTRADOS --&gt;&lt;h1 style=&quot;margin-bottom:0; text-align:center;&quot;&gt;Dr. Shimizu&lt;/h1&gt;&lt;h3 style=&quot;margin-top:5px; color:#3b2f2f; text-align:center;&quot;&gt;Interview Transcript — Japan&lt;/h3&gt;&lt;!-- BOTÓN PARA REPRODUCIR AUDIO --&gt;&lt;button class=&quot;vintage-btn&quot; onclick=&quot;document.getElementById(&#39;audioyuto&#39;).play()&quot; 
         style=&quot;display:block; margin:10px auto;&quot;&gt;▶ Play Interview&lt;/button&gt;&lt;!-- AUDIO --&gt;
-&lt;audio id=&quot;audioyuto&quot;&gt;&lt;source src=&quot;assets/audio/audioyuto.mp3&quot; type=&quot;audio/mpeg&quot;&gt;&lt;/audio&gt;&lt;script&gt;
+&lt;audio id=&quot;audioyuto&quot;&gt;&lt;source src=&quot;audioyuto.mp3&quot; type=&quot;audio/mpeg&quot;&gt;&lt;/audio&gt;&lt;script&gt;
     document.getElementById(&quot;audioyuto&quot;).volume = 1;  // Valor entre 0.0 y 1.0
 &lt;/script&gt;&lt;!-- DIVISOR VINTAGE --&gt;&lt;hr style=&quot;
       border: 0;
@@ -546,37 +546,37 @@ But I wonder, in the end, whether it was not the physical wounds that marked us 
 })();
 &lt;/script&gt;</tw-passagedata><tw-passagedata pid="3" name="Archive" tags="" position="900,400" size="100,100">:: Archive
 &lt;div class=&quot;archive-container&quot;&gt;&lt;!-- Tarjeta de bienvenida --&gt;&lt;div class=&quot;story-card welcome-card&quot;&gt;&lt;div class=&quot;story-info&quot;&gt;&lt;div class=&quot;story-name&quot;&gt;Welcome to the Archive!&lt;/div&gt;&lt;p class=&quot;story-text&quot;&gt;Here, you can explore a collection of stories that examine the human and environmental impacts linked to nuclear risks.&lt;br&gt;&lt;br&gt;Each narrative invites you to reflect on the lived experiences of people and communities impacted throughout history.&lt;br&gt;&lt;br&gt;Take your time — and get to know the voices shaped by these experiences.&lt;/p&gt;&lt;/div&gt;&lt;/div&gt; &lt;!-- Luna --&gt;&lt;div class=&quot;story-card&quot;&gt;
-    &lt;img src=&quot;assets/illustrations/IMAGEN_LUNA.jpg&quot;&gt;
+    &lt;img src=&quot;IMAGEN_LUNA.jpg&quot;&gt;
     &lt;div class=&quot;story-info&quot;&gt;&lt;div class=&quot;story-name&quot;&gt;Luna&lt;/div&gt;&lt;p class=&quot;story-text&quot;&gt;A dog left behind after the Chernobyl evacuation, whose quiet story reminds us that not only humans suffer in nuclear disasters…Luna developed severe skin injuries and organ failure, showing how radiation slowly destroyed the bodies of abandoned animals in the blast zone.
       &lt;/p&gt;&lt;button class=&quot;vintage-btn&quot; onclick=&#39;SugarCube.Engine.play(&quot;Context Luna&quot;)&#39;&gt;Get to know Luna&#39;s story
       &lt;/button&gt;
     &lt;/div&gt;
   &lt;/div&gt;&lt;!-- Yuto --&gt;&lt;div class=&quot;story-card&quot;&gt;
-    &lt;img src=&quot;assets/illustrations/IMAGEN_YUTO.jpg&quot;&gt;
+    &lt;img src=&quot;IMAGEN_YUTO.jpg&quot;&gt;
     &lt;div class=&quot;story-info&quot;&gt;&lt;div class=&quot;story-name&quot;&gt;Dr. Shimizu&lt;/div&gt;&lt;p class=&quot;story-text&quot;&gt;Yuto, a doctor from Japan, carries the scars of radiation exposure as he recalls the devastation he witnessed firsthand. Through his memories, he describes the overwhelming destruction and the anguish in the eyes of the patients he tried to save, revealing the human cost that lingers long after the disaster itself.
       &lt;/p&gt;&lt;button class=&quot;vintage-btn&quot; onclick=&#39;SugarCube.Engine.play(&quot;Context Dr. Shimizu&quot;)&#39;&gt;Get to know Dr. Shimizu&#39;s story
       &lt;/button&gt;
     &lt;/div&gt;
   &lt;/div&gt;&lt;!-- Hibakujumoku --&gt;&lt;div class=&quot;story-card&quot;&gt;
-    &lt;img src=&quot;assets/illustrations/IMAGEN_HIBAKUJUMOKU.jpg&quot;&gt;
+    &lt;img src=&quot;IMAGEN_HIBAKUJUMOKU.jpg&quot;&gt;
     &lt;div class=&quot;story-info&quot;&gt;&lt;div class=&quot;story-name&quot;&gt;Hibakujumoku&lt;/div&gt;&lt;p class=&quot;story-text&quot;&gt;A story of resilience and renewal, this narrative is told from the perspective of a hibakujumoku—a tree that survived the nuclear devastation of Hiroshima. Through its leaves and its scarred trunk, it shares a quiet testimony of reconstruction, strength, and enduring perseverance.
       &lt;/p&gt;&lt;button class=&quot;vintage-btn&quot; onclick=&#39;SugarCube.Engine.play(&quot;Context Hibakujumoku&quot;)&#39;&gt; Get to know the story of Hibakujumoku
       &lt;/button&gt;
     &lt;/div&gt;
   &lt;/div&gt;&lt;!-- Ardi --&gt;&lt;div class=&quot;story-card&quot;&gt;
-    &lt;img src=&quot;assets/illustrations/IMAGEN_ARDI.jpg&quot;&gt;
+    &lt;img src=&quot;IMAGEN_ARDI.jpg&quot;&gt;
     &lt;div class=&quot;story-info&quot;&gt;&lt;div class=&quot;story-name&quot;&gt;Ardi&lt;/div&gt;&lt;p class=&quot;story-text&quot;&gt;Ardi, a young woman from Indonesia, grew up in a community unknowingly exposed to radioactive CS-137 from contaminated scrap metal. Workers and neighbors began to fall ill without understanding why. Her story follows the long fight to uncover the source of the poisoning and to seek justice for those harmed by industrial radiation, revealing how invisible contamination can devastate lives long before the truth comes to light.
       &lt;/p&gt;&lt;button class=&quot;vintage-btn&quot; onclick=&#39;SugarCube.Engine.play(&quot;Context Ardi&quot;)&#39;&gt;Get to know Ardi&#39;s story
       &lt;/button&gt;
     &lt;/div&gt;
   &lt;/div&gt;&lt;!-- Nayeli --&gt;&lt;div class=&quot;story-card&quot;&gt;
-    &lt;img src=&quot;assets/illustrations/IMAGEN_NAYELI.jpg&quot;&gt;
+    &lt;img src=&quot;IMAGEN_NAYELI.jpg&quot;&gt;
     &lt;div class=&quot;story-info&quot;&gt;&lt;div class=&quot;story-name&quot;&gt;Nayeli&lt;/div&gt;&lt;p class=&quot;story-text&quot;&gt;Nayeli, a 15-year-old from New Mexico, shares the experiences of Native communities affected by the Trinity test—especially Mescalero Apache families and the downwind populations who were never warned. Her story reflects how the fallout reshaped daily life, health, and memory, leaving a legacy of harm that young people like her are still trying to understand and confront today.
       &lt;/p&gt;&lt;button class=&quot;vintage-btn&quot; onclick=&#39;SugarCube.Engine.play(&quot;Context Nayeli&quot;)&#39;&gt;Get to know Nayeli&#39;s story
       &lt;/button&gt;
     &lt;/div&gt;
   &lt;/div&gt;&lt;!-- Zhansaya --&gt;&lt;div class=&quot;story-card&quot;&gt;
-    &lt;img src=&quot;assets/illustrations/IMAGEN_ZHANSAYA.jpg&quot;&gt;
+    &lt;img src=&quot;IMAGEN_ZHANSAYA.jpg&quot;&gt;
     &lt;div class=&quot;story-info&quot;&gt;&lt;div class=&quot;story-name&quot;&gt;Zhansaya&lt;/div&gt;
      &lt;p class=&quot;story-text&quot;&gt;Zhansaya, from the city of Semey near the Semipalatinsk testing site, grew up in a community marked by decades of nuclear experimentation. Her story reveals the widespread collateral effects of the tests—illnesses passed through generations, landscapes quietly scarred, and families living with consequences they never chose but could never escape.
       &lt;/p&gt;&lt;button class=&quot;vintage-btn&quot; onclick=&#39;SugarCube.Engine.play(&quot;Context Zhansaya&quot;)&#39;&gt;Get to know Zhansaya&#39;s story
@@ -610,7 +610,7 @@ But I wonder, in the end, whether it was not the physical wounds that marked us 
     &quot;They didn’t know its name, but it was there, settling quietly over everything.&quot;,
     &quot;Then came the aftershocks: not of sound, but of life.&quot;,
     &quot;Animals grew restless, crops shifted in strange ways, and sickness crept into the village with no explanation.&quot;,
-    &quot;My grandparents lost friends, neighbors, and even family members to diseases that appeared slowly, for no clear reason, and never went away. They told me how mothers would worry every time a child coughed, how fathers would pray silently for strength they didn&#39;t know how to give their families.&quot;,
+    &quot;My grandparents lost friends, neighbors, and even family members to diseases that appeared slowly, for no clear reason, and never went away.&quot;,
      &quot;They learned from a young age to be careful with water, food, and their health.&quot;,
     &quot;For my parents&#39; generation too, going to the hospital was more common than going to the playground.&quot;,
     &quot;They watched their classmates struggle with illnesses they didn&#39;t understand. Even now, when I get sick, I see them worrying. My grandparents, my parents, they inherited this without even knowing why.&quot;,
@@ -974,9 +974,9 @@ sponsored by UNODA and the Government of Japan.
 
 </tw-passagedata><tw-passagedata pid="11" name="Context Dr. Shimizu" tags="" position="600,500" size="100,100">&lt;div class=&quot;vintage-box&quot;&gt;
   &lt;h1&gt;Hiroshima and Nagasaki Nuclear Bombings&lt;/h1&gt;&lt;h3 style=&quot;margin-top:5px; color:#3b2f2f;&quot;&gt;Japan, 1945&lt;/h3&gt;&lt;hr style=&quot;border: 0; height: 2px; background: linear-gradient(to right, #3b2f2f 40%, transparent 50%, #3b2f2f 60%); margin: 15px 0;&quot;&gt;&lt;!-- Texto con fade --&gt;&lt;div id=&quot;fade-text&quot;&gt;&lt;/div&gt;&lt;!-- Polaroids --&gt;
-  &lt;div class=&quot;polaroid-container&quot;&gt;&lt;div class=&quot;polaroid&quot;&gt;&lt;img src=&quot;assets/illustrations/photo 1 Context Dr. Shimizu.jpg&quot; alt=&quot;Dr. Shimizu photo 1&quot;&gt;
+  &lt;div class=&quot;polaroid-container&quot;&gt;&lt;div class=&quot;polaroid&quot;&gt;&lt;img src=&quot;photo 1 Context Dr. Shimizu.jpg&quot; alt=&quot;Dr. Shimizu photo 1&quot;&gt;
       &lt;span class=&quot;caption&quot;&gt;Hiroshima Nuclear Bombing&lt;/span&gt;
-    &lt;/div&gt;&lt;div class=&quot;polaroid&quot;&gt;&lt;img src=&quot;assets/illustrations/photo 2 Context Dr. Shimizu.jpg&quot; alt=&quot;Dr. Shimizu photo 2&quot;&gt;
+    &lt;/div&gt;&lt;div class=&quot;polaroid&quot;&gt;&lt;img src=&quot;photo 2 Context Dr. Shimizu.jpg&quot; alt=&quot;Dr. Shimizu photo 2&quot;&gt;
       &lt;span class=&quot;caption&quot;&gt;Nagasaki Nuclear Bombing&lt;/span&gt;
     &lt;/div&gt;
   &lt;/div&gt;&lt;!-- Referencias --&gt;
@@ -1070,9 +1070,9 @@ sponsored by UNODA and the Government of Japan.
 }
 &lt;/style&gt;</tw-passagedata><tw-passagedata pid="12" name="Context Zhansaya" tags="" position="700,500" size="100,100">&lt;div class=&quot;vintage-box&quot;&gt;
   &lt;h1&gt;Semipalatinsk Testing Site&lt;/h1&gt;&lt;h3 style=&quot;margin-top:5px; color:#3b2f2f;&quot;&gt;Kazakhstan, 1949 - 1989&lt;/h3&gt;&lt;hr style=&quot;border: 0; height: 2px; background: linear-gradient(to right, #3b2f2f 40%, transparent 50%, #3b2f2f 60%); margin: 15px 0;&quot;&gt;&lt;!-- Texto con fade --&gt;&lt;div id=&quot;fade-text&quot;&gt;&lt;/div&gt;&lt;!-- Polaroids --&gt;
-  &lt;div class=&quot;polaroid-container&quot;&gt;&lt;div class=&quot;polaroid&quot;&gt;&lt;img src=&quot;assets/illustrations/photo 1 Context Zhansaya.jpeg&quot; alt=&quot;Zhansaya photo 1&quot;&gt;
+  &lt;div class=&quot;polaroid-container&quot;&gt;&lt;div class=&quot;polaroid&quot;&gt;&lt;img src=&quot;photo 1 Context Zhansaya.jpeg&quot; alt=&quot;Zhansaya photo 1&quot;&gt;
       &lt;span class=&quot;caption&quot;&gt;Semipalatinsk Nuclear Test Site&lt;/span&gt;
-    &lt;/div&gt;&lt;div class=&quot;polaroid&quot;&gt;&lt;img src=&quot;assets/illustrations/photo 2 Context Zhansaya.jpg&quot; alt=&quot;Zhansaya photo 2&quot;&gt;
+    &lt;/div&gt;&lt;div class=&quot;polaroid&quot;&gt;&lt;img src=&quot;photo 2 Context Zhansaya.jpg&quot; alt=&quot;Zhansaya photo 2&quot;&gt;
       &lt;span class=&quot;caption&quot;&gt;Semipalatinsk Nuclear Test Site&lt;/span&gt;
     &lt;/div&gt;
   &lt;/div&gt;&lt;!-- Referencias --&gt;
@@ -1165,9 +1165,9 @@ sponsored by UNODA and the Government of Japan.
   margin: 0 8px;
 }
 &lt;/style&gt;</tw-passagedata><tw-passagedata pid="13" name="Context Luna" tags="" position="800,500" size="100,100">&lt;div class=&quot;vintage-box&quot;&gt;
-  &lt;h1&gt;Chernobyl Incident&lt;/h1&gt;&lt;h3 style=&quot;margin-top:5px; color:#3b2f2f;&quot;&gt;Ukraine, 1986&lt;/h3&gt;&lt;hr style=&quot;border: 0; height: 2px; background: linear-gradient(to right, #3b2f2f 40%, transparent 50%, #3b2f2f 60%); margin: 15px 0;&quot;&gt;&lt;!-- Texto con fade --&gt;&lt;div id=&quot;fade-text&quot;&gt;&lt;/div&gt;&lt;!-- Polaroids --&gt;&lt;div class=&quot;polaroid-container&quot;&gt;&lt;div class=&quot;polaroid&quot;&gt;&lt;img src=&quot;assets/illustrations/photo 1 Context Luna.jpg&quot; alt=&quot;Chernobyl photo 1&quot;&gt;
+  &lt;h1&gt;Chernobyl Incident&lt;/h1&gt;&lt;h3 style=&quot;margin-top:5px; color:#3b2f2f;&quot;&gt;Ukraine, 1986&lt;/h3&gt;&lt;hr style=&quot;border: 0; height: 2px; background: linear-gradient(to right, #3b2f2f 40%, transparent 50%, #3b2f2f 60%); margin: 15px 0;&quot;&gt;&lt;!-- Texto con fade --&gt;&lt;div id=&quot;fade-text&quot;&gt;&lt;/div&gt;&lt;!-- Polaroids --&gt;&lt;div class=&quot;polaroid-container&quot;&gt;&lt;div class=&quot;polaroid&quot;&gt;&lt;img src=&quot;photo 1 Context Luna.jpg&quot; alt=&quot;Chernobyl photo 1&quot;&gt;
       &lt;span class=&quot;caption&quot;&gt;Reactor No. 4, 1986&lt;/span&gt;
-    &lt;/div&gt;&lt;div class=&quot;polaroid&quot;&gt;&lt;img src=&quot;assets/illustrations/photo 2 Context Luna.jpg&quot; alt=&quot;Chernobyl photo 2&quot;&gt;&lt;span class=&quot;caption&quot;&gt;Evacuation Zone&lt;/span&gt;
+    &lt;/div&gt;&lt;div class=&quot;polaroid&quot;&gt;&lt;img src=&quot;photo 2 Context Luna.jpg&quot; alt=&quot;Chernobyl photo 2&quot;&gt;&lt;span class=&quot;caption&quot;&gt;Evacuation Zone&lt;/span&gt;
     &lt;/div&gt;
   &lt;/div&gt;&lt;!-- Referencias --&gt;&lt;div class=&quot;sources-box&quot;&gt;&lt;h4&gt;Sources&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;Cunningham, K. (2022). The wild dogs of Chernobyl: The story of the pups born on radioactive wasteland. Welcome to the Jungle.&lt;/li&gt;
 
@@ -1270,9 +1270,9 @@ sponsored by UNODA and the Government of Japan.
 &lt;/style&gt;
 </tw-passagedata><tw-passagedata pid="14" name="Context Ardi" tags="" position="900,500" size="100,100">&lt;div class=&quot;vintage-box&quot;&gt;
   &lt;h1&gt;Cesium - 137&lt;/h1&gt;&lt;h3 style=&quot;margin-top:5px; color:#3b2f2f;&quot;&gt;Indonesia, 2020&lt;/h3&gt;&lt;hr style=&quot;border: 0; height: 2px; background: linear-gradient(to right, #3b2f2f 40%, transparent 50%, #3b2f2f 60%); margin: 15px 0;&quot;&gt;&lt;!-- Texto con fade --&gt;&lt;div id=&quot;fade-text&quot;&gt;&lt;/div&gt;&lt;!-- Polaroids --&gt;
-  &lt;div class=&quot;polaroid-container&quot;&gt;&lt;div class=&quot;polaroid&quot;&gt;&lt;img src=&quot;assets/illustrations/photo 1 Context Ardi.jpeg&quot; alt=&quot;Ardi photo 1&quot;&gt;
+  &lt;div class=&quot;polaroid-container&quot;&gt;&lt;div class=&quot;polaroid&quot;&gt;&lt;img src=&quot;photo 1 Context Ardi.jpeg&quot; alt=&quot;Ardi photo 1&quot;&gt;
       &lt;span class=&quot;caption&quot;&gt;2025: Indonesia begins Cleanup&lt;/span&gt;
-    &lt;/div&gt;&lt;div class=&quot;polaroid&quot;&gt;&lt;img src=&quot;assets/illustrations/photo 2 Context Ardi.png&quot; alt=&quot;Ardi photo 2&quot;&gt;
+    &lt;/div&gt;&lt;div class=&quot;polaroid&quot;&gt;&lt;img src=&quot;photo 2 Context Ardi.png&quot; alt=&quot;Ardi photo 2&quot;&gt;
       &lt;span class=&quot;caption&quot;&gt;Radiation Contamination Sites&lt;/span&gt;
     &lt;/div&gt;
   &lt;/div&gt;&lt;!-- Referencias --&gt;
@@ -1369,9 +1369,9 @@ sponsored by UNODA and the Government of Japan.
 }
 &lt;/style&gt;</tw-passagedata><tw-passagedata pid="15" name="Context Hibakujumoku" tags="" position="1100,500" size="100,100">&lt;div class=&quot;vintage-box&quot;&gt;
   &lt;h1&gt;The Hibakujumokus&lt;/h1&gt;&lt;h3 style=&quot;margin-top:5px; color:#3b2f2f;&quot;&gt;Japan, 1945 - Present&lt;/h3&gt;&lt;hr style=&quot;border: 0; height: 2px; background: linear-gradient(to right, #3b2f2f 40%, transparent 50%, #3b2f2f 60%); margin: 15px 0;&quot;&gt;&lt;!-- Texto con fade --&gt;&lt;div id=&quot;fade-text&quot;&gt;&lt;/div&gt;&lt;!-- Polaroids --&gt;
-  &lt;div class=&quot;polaroid-container&quot;&gt;&lt;div class=&quot;polaroid&quot;&gt;&lt;img src=&quot;assets/illustrations/photo 1 Context Hibakujumoku.jpeg&quot; alt=&quot;Hibakujumoku photo 1&quot;&gt;
+  &lt;div class=&quot;polaroid-container&quot;&gt;&lt;div class=&quot;polaroid&quot;&gt;&lt;img src=&quot;photo 1 Context Hibakujumoku.jpeg&quot; alt=&quot;Hibakujumoku photo 1&quot;&gt;
       &lt;span class=&quot;caption&quot;&gt;Hibakujumoku&lt;/span&gt;
-    &lt;/div&gt;&lt;div class=&quot;polaroid&quot;&gt;&lt;img src=&quot;assets/illustrations/photo 2 Context Hibakujumoku.jpg&quot; alt=&quot;Hibakujumoku photo 2&quot;&gt;
+    &lt;/div&gt;&lt;div class=&quot;polaroid&quot;&gt;&lt;img src=&quot;photo 2 Context Hibakujumoku.jpg&quot; alt=&quot;Hibakujumoku photo 2&quot;&gt;
       &lt;span class=&quot;caption&quot;&gt;Hibakujumoku´s Before and After&lt;/span&gt;
     &lt;/div&gt;
   &lt;/div&gt;&lt;!-- Referencias --&gt;
@@ -1470,9 +1470,9 @@ sponsored by UNODA and the Government of Japan.
 
 </tw-passagedata><tw-passagedata pid="16" name="Context Nayeli" tags="" position="1000,500" size="100,100">&lt;div class=&quot;vintage-box&quot;&gt;
   &lt;h1&gt;The Trinity Test&lt;/h1&gt;&lt;h3 style=&quot;margin-top:5px; color:#3b2f2f;&quot;&gt;New Mexico, 1945&lt;/h3&gt;&lt;hr style=&quot;border: 0; height: 2px; background: linear-gradient(to right, #3b2f2f 40%, transparent 50%, #3b2f2f 60%); margin: 15px 0;&quot;&gt;&lt;!-- Texto con fade --&gt;&lt;div id=&quot;fade-text&quot;&gt;&lt;/div&gt;&lt;!-- Polaroids --&gt;
-  &lt;div class=&quot;polaroid-container&quot;&gt;&lt;div class=&quot;polaroid&quot;&gt;&lt;img src=&quot;assets/illustrations/photo 1 Context Nayeli.jpg&quot; alt=&quot;Nayeli photo 1&quot;&gt;
+  &lt;div class=&quot;polaroid-container&quot;&gt;&lt;div class=&quot;polaroid&quot;&gt;&lt;img src=&quot;photo 1 Context Nayeli.jpg&quot; alt=&quot;Nayeli photo 1&quot;&gt;
       &lt;span class=&quot;caption&quot;&gt;Mescalero Apache Tribe&lt;/span&gt;
-    &lt;/div&gt;&lt;div class=&quot;polaroid&quot;&gt;&lt;img src=&quot;assets/illustrations/photo 2 Context Nayeli.jpg&quot; alt=&quot;Nayeli photo 2&quot;&gt;
+    &lt;/div&gt;&lt;div class=&quot;polaroid&quot;&gt;&lt;img src=&quot;photo 2 Context Nayeli.jpg&quot; alt=&quot;Nayeli photo 2&quot;&gt;
       &lt;span class=&quot;caption&quot;&gt;Trinity Test&lt;/span&gt;
     &lt;/div&gt;
   &lt;/div&gt;&lt;!-- Referencias --&gt;
